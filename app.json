@@ -1,0 +1,104 @@
+{
+  "expo": {
+    "name": "OnSpace AI",
+    "slug": "onspace-app",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/images/onboarding1.jpg",
+    "splash": {
+      "image": "./assets/images/onboarding1.jpg",
+      "resizeMode": "contain",
+      "backgroundColor": "#080808"
+    },
+    "scheme": "onspaceapp",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.onspace.ai",
+      "buildNumber": "1",
+      "infoPlist": {
+        "NSMicrophoneUsageDescription": "OnSpace AI використовує мікрофон для голосового спілкування з AI-сомельє. Ваш голос перетворюється на текст і не зберігається. | OnSpace AI uses microphone for voice interaction with the AI sommelier. Your voice is converted to text and is not stored.",
+        "NSCameraUsageDescription": "OnSpace AI використовує камеру для сканування полиць із вином у магазині. Фото надсилається для аналізу і не зберігається. | OnSpace AI uses camera to scan wine shelves in stores. Photos are sent for analysis and are not stored.",
+        "NSPhotoLibraryUsageDescription": "OnSpace AI може зберігати фото вина у вашу галерею для порівняння. | OnSpace AI may save wine photos to your gallery for comparison.",
+        "NSPhotoLibraryAddUsageDescription": "Збереження зображень у вашу бібліотеку фото. | Saving images to your photo library.",
+        "NSLocationWhenInUseUsageDescription": "Геолокація використовується для пошуку найближчих винних магазинів. | Location is used to find nearby wine shops.",
+        "ITSAppUsesNonExemptEncryption": false
+      }
+    },
+
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/images/onboarding1.jpg",
+        "backgroundColor": "#080808"
+      },
+      "edgeToEdgeEnabled": true,
+      "package": "com.onspace.ai",
+      "versionCode": 1,
+      "permissions": [
+        "android.permission.RECORD_AUDIO",
+        "android.permission.CAMERA",
+        "android.permission.READ_MEDIA_IMAGES",
+        "android.permission.WRITE_EXTERNAL_STORAGE",
+        "android.permission.READ_EXTERNAL_STORAGE",
+        "android.permission.INTERNET",
+        "android.permission.ACCESS_NETWORK_STATE",
+        "android.permission.VIBRATE"
+      ]
+    },
+
+    "web": {
+      "bundler": "metro",
+      "output": "static",
+      "favicon": "./assets/images/onboarding1.jpg"
+    },
+
+    "plugins": [
+      "expo-router",
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/images/onboarding1.jpg",
+          "imageWidth": 200,
+          "resizeMode": "contain",
+          "backgroundColor": "#080808"
+        }
+      ],
+      "expo-web-browser",
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "OnSpace AI використовує камеру для сканування полиць із вином. | OnSpace AI uses the camera to scan wine shelves.",
+          "microphonePermission": "OnSpace AI використовує мікрофон для голосового спілкування з AI-сомельє. | OnSpace AI uses the microphone for voice interaction with the AI sommelier.",
+          "recordAudioAndroid": true
+        }
+      ],
+      [
+        "expo-av",
+        {
+          "microphonePermission": "OnSpace AI використовує мікрофон для голосового спілкування з AI-сомельє. | OnSpace AI uses the microphone for voice interaction with the AI sommelier."
+        }
+      ],
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "OnSpace AI може зберігати фото вина у вашу галерею. | OnSpace AI may save wine photos to your gallery.",
+          "cameraPermission": "OnSpace AI використовує камеру для сканування полиць із вином. | OnSpace AI uses the camera to scan wine shelves."
+        }
+      ],
+      "expo-barcode-scanner",
+      "@react-native-community/datetimepicker"
+    ],
+
+    "experiments": {
+      "typedRoutes": true
+    },
+
+    "extra": {
+      "eas": {
+        "projectId": "YOUR_EAS_PROJECT_ID"
+      }
+    }
+  }
+}

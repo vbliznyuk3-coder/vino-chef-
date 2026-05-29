@@ -1,0 +1,25 @@
+{
+  "version": 2,
+  "name": "onspace-ai",
+  "builds": [
+    {
+      "src": "package.json",
+      "use": "@vercel/static-build",
+      "config": {
+        "distDir": "dist"
+      }
+    }
+  ],
+  "routes": [
+    {
+      "src": "/(.*)",
+      "dest": "/index.html"
+    }
+  ],
+  "env": {
+    "EXPO_PUBLIC_SUPABASE_URL": "@supabase-url",
+    "EXPO_PUBLIC_SUPABASE_ANON_KEY": "@supabase-anon-key",
+    "EXPO_PUBLIC_OPENAI_API_KEY": "@openai-api-key",
+    "EXPO_PUBLIC_ELEVENLABS_API_KEY": "@elevenlabs-api-key"
+  }
+}

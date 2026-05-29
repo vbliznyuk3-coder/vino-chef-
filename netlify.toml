@@ -1,0 +1,17 @@
+[build]
+  publish = "dist"
+  command = "npm run build:web"
+
+[build.environment]
+  NODE_VERSION = "18"
+
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
+
+[context.production.environment]
+  EXPO_PUBLIC_SUPABASE_URL = "https://zlchnqmwrqxkykgzqnpjja.supabase.co"
+  EXPO_PUBLIC_SUPABASE_ANON_KEY = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InpsY2hucW13cnF4eWtnenFucGphIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NzY3NjkxNDMsImV4cCI6MjA5MjM0NTE0M30.u9hWetN3VEXPO_PUBLIC_OPENAI_API_KEY=sk-proj-1234567890-placeholder"
+  EXPO_PUBLIC_OPENAI_API_KEY = "sk-proj-1234567890-placeholder"
+  EXPO_PUBLIC_ELEVENLABS_API_KEY = "123"
